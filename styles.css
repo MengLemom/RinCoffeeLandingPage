@@ -1,0 +1,174 @@
+.header-home {
+  background-color: #4b2e2b;
+}
+.header-home > .head-shopName {
+  color: #f5e6d3;
+}
+.bigBg {
+  position: relative;
+}
+.bigBg > img {
+  height: 50vh;
+  object-fit: cover;  /* ✅ ADDED: prevents image stretching */
+  display: block; /* ✅ ADDED: removes bottom spacing gap */
+}
+.bigBg > .first-Section {
+  background-color: #6F4E37;
+  min-height: 50vh; /* 🔄 CHANGED: from height → min-height (more flexible) */
+  width: 100%;
+}
+.circle1 {
+  position: absolute;
+  top: 10%;
+  left: 10%;
+  height: 250px; /* 🔄 CHANGED: reduced from 300px */
+  width: 250px; /* 🔄 CHANGED: reduced from 300px */
+  background-color: #f5e6d3;
+  border-radius: 50%; /* 🔄 CHANGED: from 100% → 50% (cleaner standard) */
+   box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3); /* 🔄 CHANGED: softer modern shadow */
+}
+/* card */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;          /* ✅ ADDED: prevents overflow on small screen */
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;  /* 🔄 CHANGED: replaced % with fixed spacing */
+  padding: 0 60px;          /* ✅ ADDED: prevents edge touching */
+  overflow: auto; /* ✅ ADDED: allows horizontal scroll if needed */
+   /* ❌ REMOVED: margin-left: -8% (was breaking layout) */
+  margin-bottom: 20px;
+}
+.card-layout {
+  /* ❌ REMOVED: fixed height (was 300px) */
+  max-height: 300px; /* 🔄 CHANGED: replaced fixed height with max-height for flexibility */
+  width: 200px;
+  justify-content: center;
+  text-align: center;
+  background-color: #f5e6d3;
+  border-radius: 25px; /* 🔄 CHANGED: from 30px → smoother */
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.25); /* 🔄 CHANGED: modern shadow */
+  transition: 0.3s ease;    /* ✅ ADDED: smooth hover */
+  margin-top: 5px;
+}
+.card-layout:hover {
+  transform: translateY(-5px); /* ✅ ADDED: hover lift effect */
+}
+.card-layout > img {
+  height: 160px;            /* 🔄 CHANGED: from 60% → fixed better control */
+  width: 100%;
+   object-fit: cover;        /* ✅ ADDED: prevent distortion */
+ border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+}
+/* text-box */
+.Text-box {
+ position: absolute;
+  top: 25%;
+  right: 8%; /* 🔄 CHANGED: from 10% → better spacing */
+  transform: translateY(-50%);
+   /* ❌ REMOVED: fixed height 600px (was breaking responsiveness) */
+  max-width: 450px;         /* 🔄 CHANGED: replaced fixed 500px */
+  width: 90%; /* ✅ ADDED: makes responsive */
+  background-color: #f5e6d3;
+  border-radius: 40px;  /* 🔄 CHANGED: from 20% → consistent shape */
+  box-shadow: 0px 0px 5px 5px rgba(51, 51, 51, 0.5);
+  /*
+Source - https://stackoverflow.com/a/46475319
+Posted by Steve Holgado
+Retrieved 2026-02-23, License - CC BY-SA 3.0
+*/
+}
+.box-texT {
+  border: 1px solid #4b2e2b;
+  border-radius: 35px;
+  margin-top: 12px;
+  flex-grow: 1; 
+}
+.contact-Us {
+  width: 120px;
+  border: 1px solid #4b2e2b;
+  border-radius: 10px;
+  margin-left: 35%;
+}
+.contact-Us:hover {
+    color: #f5e6d3;
+    background-color: #6F4E37;
+}
+.mapImg {
+  width: 70%;
+  height: 70%;
+  border-radius: 30px;
+}
+.footer-Section {
+  
+  background-color: #4b2e2b;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.part1 {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.part2 {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* small breakpoint for mobile responsiveness */
+@media screen and (max-width: 875px) {
+  .bigBg > img {
+  height: 100vh;
+  object-fit: cover;  /* ✅ ADDED: prevents image stretching */
+  display: block; /* ✅ ADDED: removes bottom spacing gap */
+  }
+  .bigBg > .first-Section {
+    background-color: #6F4E37;
+    max-height: auto; /* 🔄 CHANGED: from height → min-height (more flexible) */
+    width: 100%;
+  }
+  .Text-box {
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 400px;
+    width: 300px;
+  }
+  .card-container {
+    overflow: auto; /* ✅ ADDED: allows horizontal scroll on small screens */
+    flex-direction: column; /* 🔄 CHANGED: from wrap → row for horizontal scroll */
+    align-items: center;
+    margin-left: -10%;
+
+  }
+  .circle1 {
+    top: 2%;
+    left: 5%;
+    height: 100px;
+    width: 100px;
+  }
+  .first-Section {
+    height: 40vh;
+  }
+  .contact-Us {
+  width: 120px;
+  border: 1px solid #4b2e2b;
+  border-radius: 10px;
+  margin-left: 30%;
+  }
+  .second-Section {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .part1{
+    width: 100%;
+  }
+  .part2{
+    width: 100%;
+  }
+}
